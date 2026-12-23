@@ -16,7 +16,7 @@ portfolio/
 │   ├── dados.js          conteúdo: projetos, certificados, habilidades, e-mail
 │   └── script.js         funcionamento (não precisa mexer)
 ├── assets/
-│   ├── fonts/            fonte Archivo
+│   ├── fonts/            fontes Sora e Figtree
 │   ├── images/           ícone do site, prévia do link, logos das tecnologias
 │   ├── projetos/         imagens dos projetos, uma pasta para cada
 │   └── certificados/     PDFs e imagens dos certificados
@@ -50,6 +50,7 @@ Com `imagem` e `pdf`, a imagem aparece no site e um botão abre o PDF. Se tiver 
 Em `js/dados.js`, lista `PROJETOS`:
 
 - Para completar um trecho, troque `pendente: "..."` por `texto: ["Seu texto."]`.
+- Para colocar a logo no card, salve `logo.png` (fundo transparente) em `assets/projetos/` + o `id` do projeto. Sem ela, o card mostra a capa. Para o painel de habilidades, salve também `simbolo.png`, só com o desenho da logo.
 - Para colocar a capa, salve a imagem na pasta do projeto e preencha `capa`.
 - Para um projeto novo, copie o modelo no fim da lista. A página dele é criada sozinha.
 - `destaque: true` mostra um card grande; `false` coloca na lista "Outros projetos".
@@ -58,9 +59,18 @@ Em `js/dados.js`, lista `PROJETOS`:
 
 Em `js/dados.js`, lista `HABILIDADES`. O ícone é opcional e fica em `assets/images/tecnologias/`.
 
+O teclado do site usa o campo `uso`: se o texto citar o nome de um projeto (`"no Revigorar"`) ou `"neste site"`, a tecla fica ligada a ele. Com `uso: ""`, aparece "Faz parte do que conheço e venho estudando".
+
+## Ligar um marco da trajetória a um projeto ou certificado
+
+Use no `titulo` da `TRAJETORIA` exatamente o mesmo nome do projeto ou do certificado. O botão "Ver projeto" ou "Ver certificado" aparece sozinho.
+
+## Colocar sua foto
+
+Salve uma foto com fundo transparente em `assets/images/foto.png` e, em `index.html`, tire as marcas de comentário da linha indicada na seção de início.
+
 ## Antes de publicar
 
-- [ ] Preencher `email` em `js/dados.js`.
 - [ ] Completar os campos marcados como "A preencher".
 - [ ] Mudar `mostrarPendencias` para `false`. O que ainda estiver vazio deixa de aparecer.
 - [ ] Em `index.html`, trocar o `og:image` pelo endereço completo da imagem no site publicado.
@@ -74,4 +84,4 @@ Em `js/dados.js`, lista `HABILIDADES`. O ícone é opcional e fica em `assets/im
 
 ## Créditos
 
-Fonte [Archivo](https://github.com/Omnibus-Type/Archivo) (licença OFL) e logos do [Simple Icons](https://simpleicons.org). As marcas pertencem aos seus donos.
+Fontes [Sora](https://github.com/sora-xor/sora-font) e [Figtree](https://github.com/erikdkennedy/figtree) (licença OFL) e logos do [Simple Icons](https://simpleicons.org). As marcas pertencem aos seus donos.

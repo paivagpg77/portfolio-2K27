@@ -6,7 +6,7 @@
 
 const CONFIG = {
   // Seu e-mail. Enquanto estiver vazio, o site mostra um espaço reservado.
-  email: "",
+  email: "paiva.info10@gmail.com",
 
   // true  = mostra os campos "a preencher" (use enquanto monta o site)
   // false = esconde todos eles (use antes de publicar)
